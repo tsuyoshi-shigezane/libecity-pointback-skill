@@ -1,0 +1,8 @@
+{
+  "name": "libecity-pointback-skill",
+  "description": "リベシティ市場でのポイントバックキャンペーン申請を自動化するスキル",
+  "version": "1.0.0",
+  "author": {
+    "name": "libecity-user"
+  }
+}
